@@ -1,0 +1,16 @@
+platform_url = "wss://phoenix.example.org"
+agent_id = "00000000-0000-0000-0000-000000000000"
+enrollment_token = "replace-with-token-from-admin"
+
+# Omit to assess once per connection. With no profiles, report presence only.
+# interval_minutes = 60
+
+# [yara]
+# binary = "/opt/assessment/yr"
+# rules = "/opt/assessment/rules/approved.yar"
+# evidence = "/var/lib/assessment/artifacts"
+
+# [hayabusa]
+# binary = "/opt/assessment/hayabusa/hayabusa"
+# rules = "/opt/assessment/hayabusa/rules"
+# evidence = "/var/lib/assessment/exported-evtx"
